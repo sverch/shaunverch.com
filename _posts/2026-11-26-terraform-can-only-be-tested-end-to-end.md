@@ -2,7 +2,7 @@
 layout: post
 title:  "Terraform Can Only Be Tested End To End"
 date:   2026-11-26 01:00:00 -0500
-categories: iac terraform cloud provisioning
+categories: iac terraform
 ---
 
 Terraform allows you to define your infrastructure configuration
